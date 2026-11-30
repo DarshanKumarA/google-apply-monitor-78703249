@@ -704,7 +704,7 @@
         "Identify new product features and feature gaps, provide guidance on existing product challenges, and collaborate with Product Managers and Engineers to influence the roadmap of Google Cloud Platform.",
         "Provide expert guidance on architectural data strategies to ensure optimized utilization across different AI models. Deliver best practices recommendations, tutorials, blog articles, and technical presentations adapting to different levels of key business and technical stakeholders."
       ],
-      "verifiedAt": "2026-11-29T10:55:00.829Z",
+      "verifiedAt": "2026-11-30T01:15:48.505Z",
       "source": "Google"
     },
     {
@@ -737,7 +737,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-11-29T10:55:00.842Z",
+      "verifiedAt": "2026-11-30T01:15:48.558Z",
       "source": "Google"
     },
     {
@@ -762,7 +762,7 @@
       "duties": [
         "Participate in research to develop solutions for real-world, large-scale problems."
       ],
-      "verifiedAt": "2026-11-29T10:55:00.798Z",
+      "verifiedAt": "2026-11-30T01:15:48.541Z",
       "source": "Google"
     },
     {
@@ -1183,7 +1183,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-11-29T10:55:01.089Z",
+      "verifiedAt": "2026-11-30T01:15:48.793Z",
       "source": "Google"
     },
     {
@@ -1420,10 +1420,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-04T15:33:34.549Z",
-      "result": "Found 67 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-04T21:28:34.824Z",
       "result": "Found 67 matching roles; 0 new opening(s)"
@@ -1819,7 +1815,11 @@
     {
       "checkedAt": "2026-11-29T19:01:37.238Z",
       "result": "Found 10 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-11-30T01:15:48.188Z",
+      "result": "Found 9 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 52
+  "searchCursor": 54
 }
