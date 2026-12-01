@@ -672,7 +672,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-11-30T23:17:27.454Z",
+      "verifiedAt": "2026-12-01T11:56:46.555Z",
       "source": "Google"
     },
     {
@@ -704,7 +704,7 @@
         "Identify new product features and feature gaps, provide guidance on existing product challenges, and collaborate with Product Managers and Engineers to influence the roadmap of Google Cloud Platform.",
         "Provide expert guidance on architectural data strategies to ensure optimized utilization across different AI models. Deliver best practices recommendations, tutorials, blog articles, and technical presentations adapting to different levels of key business and technical stakeholders."
       ],
-      "verifiedAt": "2026-11-30T23:17:27.617Z",
+      "verifiedAt": "2026-12-01T11:56:46.502Z",
       "source": "Google"
     },
     {
@@ -737,7 +737,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-11-30T23:17:27.530Z",
+      "verifiedAt": "2026-12-01T11:56:46.482Z",
       "source": "Google"
     },
     {
@@ -762,7 +762,7 @@
       "duties": [
         "Participate in research to develop solutions for real-world, large-scale problems."
       ],
-      "verifiedAt": "2026-11-30T23:17:27.514Z",
+      "verifiedAt": "2026-12-01T11:56:46.531Z",
       "source": "Google"
     },
     {
@@ -1183,7 +1183,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-11-30T23:17:27.871Z",
+      "verifiedAt": "2026-12-01T11:56:46.856Z",
       "source": "Google"
     },
     {
@@ -1420,10 +1420,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-05T08:34:06.262Z",
-      "result": "Found 68 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-05T16:48:32.608Z",
       "result": "Found 66 matching roles; 0 new opening(s)"
@@ -1819,7 +1815,11 @@
     {
       "checkedAt": "2026-11-30T23:17:27.119Z",
       "result": "Found 7 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-01T11:56:46.069Z",
+      "result": "Found 9 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 58
+  "searchCursor": 60
 }
