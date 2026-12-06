@@ -1396,10 +1396,6 @@
   ],
   "checks": [
     {
-      "checkedAt": "2026-11-07T22:55:10.313Z",
-      "result": "Found 70 matching roles; 0 new opening(s)"
-    },
-    {
       "checkedAt": "2026-11-08T02:06:34.894Z",
       "result": "Found 70 matching roles; 0 new opening(s)"
     },
@@ -1794,7 +1790,11 @@
     {
       "checkedAt": "2026-12-06T12:25:16.194Z",
       "result": "Found 3 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-06T20:49:39.997Z",
+      "result": "Found 5 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 80
+  "searchCursor": 82
 }
