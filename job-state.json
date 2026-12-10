@@ -422,7 +422,8 @@
     "130401499556520646": "2026-11-25T14:04:54.489Z",
     "108715629858431686": "2026-11-25T14:04:54.489Z",
     "124359162665542342": "2026-11-26T14:21:02.105Z",
-    "79555345612972742": "2026-12-08T00:45:07.414Z"
+    "79555345612972742": "2026-12-08T00:45:07.414Z",
+    "139460656104383174": "2026-12-10T10:33:32.967Z"
   },
   "baseline": [
     {
@@ -646,6 +647,36 @@
   ],
   "newOpenings": [
     {
+      "id": "139460656104383174",
+      "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+      "location": "Bengaluru, Karnataka, India",
+      "experience": "See job details",
+      "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174-customer-and-partner-solutions-engineering-intern-bs-ms-summer-2027-english",
+      "firstDetectedAt": "2026-12-10T10:33:32.967Z",
+      "postingDate": "Not published by Google",
+      "expiryDate": "Not listed",
+      "required": [
+        "Currently pursuing a Bachelor's or Master's degree in Computer Science, Software Engineering, Information Systems, or a related technical field.",
+        "Enrolled in the Penultimate academic year of a Bachelor’s or Master’s degree.",
+        "Experience in one or more general purpose programming languages.",
+        "Ability to communicate in English fluently to actively participate in technical discussions."
+      ],
+      "preferred": [
+        "Experience coding with one or more programming languages (e.g., Java, C/C++, Python).",
+        "Excellent knowledge of SQL/No-SQL databases (e.g., PostgreSQL, MySQL, MongoDB).",
+        "Excellent knowledge of frontend development frameworks (e.g., Typescript, Angular).",
+        "Ability to complete a full-time, 10-12 week internship between May and August 2027 (exact program dates will be provided at a later point in the process)."
+      ],
+      "duties": [
+        "Provide expert technical consulting to key advertisers and internal sales teams on integrating and optimizing Google Ads products and APIs.",
+        "Design, develop, and implement customized web-based solutions, prototypes, and proof-of-concepts to address unique client business challenges.",
+        "Leverage engineering skills to adapt existing bespoke ads solutions created by regional teams into globally scaled solutions that can support customers.",
+        "Own the solution lifecycle from discovery to launch, managing maintenance bugs and feature requests, as well as deprecation for a portfolio of scaled solutions."
+      ],
+      "verifiedAt": "2026-12-10T10:33:34.215Z",
+      "source": "Google"
+    },
+    {
       "id": "79555345612972742",
       "title": "Data Center Technician, Server Operation",
       "location": "Mumbai, Maharashtra, India",
@@ -673,7 +704,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-09T22:20:12.228Z",
+      "verifiedAt": "2026-12-10T10:33:33.353Z",
       "source": "Google"
     },
     {
@@ -705,7 +736,7 @@
         "Identify new product features and feature gaps, provide guidance on existing product challenges, and collaborate with Product Managers and Engineers to influence the roadmap of Google Cloud Platform.",
         "Provide expert guidance on architectural data strategies to ensure optimized utilization across different AI models. Deliver best practices recommendations, tutorials, blog articles, and technical presentations adapting to different levels of key business and technical stakeholders."
       ],
-      "verifiedAt": "2026-12-09T22:20:12.212Z",
+      "verifiedAt": "2026-12-10T10:33:33.338Z",
       "source": "Google"
     },
     {
@@ -738,7 +769,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-09T22:20:12.581Z",
+      "verifiedAt": "2026-12-10T10:33:33.297Z",
       "source": "Google"
     },
     {
@@ -1159,7 +1190,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-09T22:20:12.838Z",
+      "verifiedAt": "2026-12-10T10:33:33.578Z",
       "source": "Google"
     },
     {
@@ -1396,10 +1427,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-09T21:31:40.878Z",
-      "result": "Found 67 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-10T03:46:30.279Z",
       "result": "Found 67 matching roles; 0 new opening(s)"
@@ -1795,7 +1822,11 @@
     {
       "checkedAt": "2026-12-09T22:20:11.852Z",
       "result": "Found 4 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-10T10:33:32.967Z",
+      "result": "Found 5 matching roles; 1 new opening(s)"
     }
   ],
-  "searchCursor": 96
+  "searchCursor": 98
 }
