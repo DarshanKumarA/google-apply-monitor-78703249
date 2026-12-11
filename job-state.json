@@ -423,7 +423,9 @@
     "108715629858431686": "2026-11-25T14:04:54.489Z",
     "124359162665542342": "2026-11-26T14:21:02.105Z",
     "79555345612972742": "2026-12-08T00:45:07.414Z",
-    "139460656104383174": "2026-12-10T10:33:32.967Z"
+    "139460656104383174": "2026-12-10T10:33:32.967Z",
+    "120323570323595974": "2026-12-11T20:12:50.718Z",
+    "142947946210435782": "2026-12-11T20:12:50.718Z"
   },
   "baseline": [
     {
@@ -647,6 +649,68 @@
   ],
   "newOpenings": [
     {
+      "id": "120323570323595974",
+      "title": "Data Center Technician",
+      "location": "Navi Mumbai, Maharashtra, India; Mumbai, Maharashtra, India",
+      "experience": "Early career",
+      "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/120323570323595974-data-center-technician",
+      "firstDetectedAt": "2026-12-11T20:12:50.718Z",
+      "postingDate": "Not published by Google",
+      "expiryDate": "Not listed",
+      "required": [
+        "Experience with assembly of mechanical or electrical systems, or performing component-level repairs and troubleshooting on technical equipment.",
+        "Experience with diagnosing and troubleshooting operating systems, computer hardware and server hardware.",
+        "Experience with networking protocols.",
+        "Ability to lift/move 50lb (23kg) of equipment and ability to exert yourself physically over extended periods of time, including frequent bending, kneeling, climbing, pushing/pulling and lifting."
+      ],
+      "preferred": [
+        "Bachelor's degree or equivalent practical experience.",
+        "2 years of experience in troubleshooting hardware and network issues using Linux tools (e.g., LPIC-1, CCNA), or MS certification.",
+        "Experience in maintenance of server and storage systems.",
+        "Experience working within a data center or network operation center environment.",
+        "Understanding of networking concepts, including topology and protocols."
+      ],
+      "duties": [
+        "Deploy and operate new data center infrastructure across projects or teams (e.g. Machine Learning platforms, network architecture).",
+        "Report issues and follow data center procedures to troubleshoot and diagnose moderately complex issues with equipment or infrastructure as they arise, and identify the resources needed to resolve identified issues.",
+        "Diagnose, repair, and perform preventative maintenance on equipment, servers, machines, and infrastructure based on identified issues with multiple solutions, independently.",
+        "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
+        "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
+      ],
+      "verifiedAt": "2026-12-11T20:12:52.175Z",
+      "source": "Google"
+    },
+    {
+      "id": "142947946210435782",
+      "title": "Software Engineer, Security/Privacy",
+      "location": "Hyderabad, Telangana, India",
+      "experience": "Early career",
+      "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
+      "firstDetectedAt": "2026-12-11T20:12:50.718Z",
+      "postingDate": "Not published by Google",
+      "expiryDate": "Not listed",
+      "required": [
+        "Bachelor’s degree or equivalent practical experience.",
+        "1 year of experience with software development in one or more programming languages (e.g., Python, C, C++, Java, JavaScript).",
+        "1 year of experience with data structures and algorithms.",
+        "1 year of experience building software for data privacy or security (e.g., identity and access management)."
+      ],
+      "preferred": [
+        "Master's degree or PhD in Computer Science or a related technical field.",
+        "Experience developing accessible technologies.",
+        "Experience in backend coding languages such as GOLang, Rust, or Java.",
+        "Experience in ML model coding languages (e.g., Python)."
+      ],
+      "duties": [
+        "Write product or system development code.",
+        "Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency).",
+        "Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.",
+        "Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality."
+      ],
+      "verifiedAt": "2026-12-11T20:12:52.227Z",
+      "source": "Google"
+    },
+    {
       "id": "139460656104383174",
       "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
       "location": "Bengaluru, Karnataka, India",
@@ -673,7 +737,7 @@
         "Leverage engineering skills to adapt existing bespoke ads solutions created by regional teams into globally scaled solutions that can support customers.",
         "Own the solution lifecycle from discovery to launch, managing maintenance bugs and feature requests, as well as deprecation for a portfolio of scaled solutions."
       ],
-      "verifiedAt": "2026-12-11T03:48:29.901Z",
+      "verifiedAt": "2026-12-11T20:12:51.141Z",
       "source": "Google"
     },
     {
@@ -704,7 +768,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-11T03:48:29.918Z",
+      "verifiedAt": "2026-12-11T20:12:51.191Z",
       "source": "Google"
     },
     {
@@ -736,7 +800,7 @@
         "Identify new product features and feature gaps, provide guidance on existing product challenges, and collaborate with Product Managers and Engineers to influence the roadmap of Google Cloud Platform.",
         "Provide expert guidance on architectural data strategies to ensure optimized utilization across different AI models. Deliver best practices recommendations, tutorials, blog articles, and technical presentations adapting to different levels of key business and technical stakeholders."
       ],
-      "verifiedAt": "2026-12-11T03:48:29.877Z",
+      "verifiedAt": "2026-12-11T20:12:51.027Z",
       "source": "Google"
     },
     {
@@ -769,7 +833,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-11T03:48:29.847Z",
+      "verifiedAt": "2026-12-11T20:12:51.073Z",
       "source": "Google"
     },
     {
@@ -1190,7 +1254,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-11T03:48:30.121Z",
+      "verifiedAt": "2026-12-11T20:12:51.403Z",
       "source": "Google"
     },
     {
@@ -1427,10 +1491,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-10T11:51:44.531Z",
-      "result": "Found 72 matching roles; 3 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-10T19:10:09.055Z",
       "result": "Found 71 matching roles; 0 new opening(s)"
@@ -1826,7 +1886,11 @@
     {
       "checkedAt": "2026-12-11T03:48:29.539Z",
       "result": "Found 10 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-11T20:12:50.718Z",
+      "result": "Found 9 matching roles; 2 new opening(s)"
     }
   ],
-  "searchCursor": 100
+  "searchCursor": 102
 }
