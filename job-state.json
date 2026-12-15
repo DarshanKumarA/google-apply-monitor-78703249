@@ -677,7 +677,7 @@
         "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
       ],
-      "verifiedAt": "2026-12-14T06:31:14.245Z",
+      "verifiedAt": "2026-12-15T02:34:19.077Z",
       "source": "Google"
     },
     {
@@ -707,7 +707,7 @@
         "Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.",
         "Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality."
       ],
-      "verifiedAt": "2026-12-14T06:31:14.232Z",
+      "verifiedAt": "2026-12-15T02:34:19.092Z",
       "source": "Google"
     },
     {
@@ -737,7 +737,7 @@
         "Leverage engineering skills to adapt existing bespoke ads solutions created by regional teams into globally scaled solutions that can support customers.",
         "Own the solution lifecycle from discovery to launch, managing maintenance bugs and feature requests, as well as deprecation for a portfolio of scaled solutions."
       ],
-      "verifiedAt": "2026-12-14T06:31:14.162Z",
+      "verifiedAt": "2026-12-15T02:34:18.992Z",
       "source": "Google"
     },
     {
@@ -768,39 +768,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-14T06:31:14.202Z",
-      "source": "Google"
-    },
-    {
-      "id": "108715629858431686",
-      "title": "Cloud Engineer, Data and AI",
-      "location": "Gurgaon, Haryana, India; Hyderabad, Telangana, India",
-      "experience": "Early career",
-      "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/108715629858431686-cloud-engineer-data-and-ai",
-      "firstDetectedAt": "2026-11-25T14:04:54.489Z",
-      "postingDate": "Not published by Google",
-      "expiryDate": "Not listed",
-      "required": [
-        "Bachelor's degree in Computer Science or equivalent practical experience.",
-        "Experience architecting and deploying enterprise-grade cloud data platforms, incorporating both streaming and batch processing workflows.",
-        "Experience writing software in Python, Scala, R, or similar.",
-        "Experience with Gemini models, ADK, Gemini Enterprise, and other google AI products."
-      ],
-      "preferred": [
-        "5 years of experience working with recommendation engines, data pipelines, or distributed machine learning.",
-        "Experience with data analytics, data visualization techniques and software, and deep learning frameworks.",
-        "Experience with core data science techniques.",
-        "Knowledge of data warehousing concepts, including data warehouse technical architectures, infrastructure components, ETL/ELT and reporting/analytic tools and environments.",
-        "Knowledge of cloud computing, including virtualization, hosted services, multi-tenant cloud infrastructures, storage systems, and content delivery networks."
-      ],
-      "duties": [
-        "Provide expert advisory on architectural frameworks and operational best practices for comprehensive Agentic platforms, encompassing deployment, monitoring, evaluation, governance, and security protocols.",
-        "Lead comprehensive artificial intelligence initiatives through strategic thought leadership, while identifying agentic workflows and designing robust architectural solutions for advanced agentic implementations.",
-        "Deliver effective big data and machine learning solutions and solve complex technical customer challenges.",
-        "Identify new product features and feature gaps, provide guidance on existing product challenges, and collaborate with Product Managers and Engineers to influence the roadmap of Google Cloud Platform.",
-        "Provide expert guidance on architectural data strategies to ensure optimized utilization across different AI models. Deliver best practices recommendations, tutorials, blog articles, and technical presentations adapting to different levels of key business and technical stakeholders."
-      ],
-      "verifiedAt": "2026-12-14T06:31:14.219Z",
+      "verifiedAt": "2026-12-15T02:34:19.011Z",
       "source": "Google"
     },
     {
@@ -833,7 +801,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-14T06:31:14.187Z",
+      "verifiedAt": "2026-12-15T02:34:19.057Z",
       "source": "Google"
     },
     {
@@ -1254,7 +1222,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-14T06:31:14.458Z",
+      "verifiedAt": "2026-12-15T02:34:19.289Z",
       "source": "Google"
     },
     {
@@ -1491,10 +1459,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-11T21:20:20.049Z",
-      "result": "Found 71 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-12T02:19:57.714Z",
       "result": "Found 71 matching roles; 0 new opening(s)"
@@ -1890,7 +1854,11 @@
     {
       "checkedAt": "2026-12-14T06:31:13.856Z",
       "result": "Found 10 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-15T02:34:18.691Z",
+      "result": "Found 7 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 110
+  "searchCursor": 112
 }
