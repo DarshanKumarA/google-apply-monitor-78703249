@@ -677,7 +677,7 @@
         "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
       ],
-      "verifiedAt": "2026-12-15T22:06:44.451Z",
+      "verifiedAt": "2026-12-16T19:42:21.518Z",
       "source": "Google"
     },
     {
@@ -707,7 +707,7 @@
         "Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.",
         "Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality."
       ],
-      "verifiedAt": "2026-12-15T22:06:44.388Z",
+      "verifiedAt": "2026-12-16T19:42:21.398Z",
       "source": "Google"
     },
     {
@@ -737,7 +737,7 @@
         "Leverage engineering skills to adapt existing bespoke ads solutions created by regional teams into globally scaled solutions that can support customers.",
         "Own the solution lifecycle from discovery to launch, managing maintenance bugs and feature requests, as well as deprecation for a portfolio of scaled solutions."
       ],
-      "verifiedAt": "2026-12-15T22:06:44.414Z",
+      "verifiedAt": "2026-12-16T19:42:21.300Z",
       "source": "Google"
     },
     {
@@ -768,7 +768,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-15T22:06:44.469Z",
+      "verifiedAt": "2026-12-16T19:42:21.336Z",
       "source": "Google"
     },
     {
@@ -801,7 +801,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-15T22:06:44.435Z",
+      "verifiedAt": "2026-12-16T19:42:21.319Z",
       "source": "Google"
     },
     {
@@ -1222,7 +1222,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-15T22:06:44.875Z",
+      "verifiedAt": "2026-12-16T19:42:21.983Z",
       "source": "Google"
     },
     {
@@ -1459,10 +1459,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-12T18:08:42.358Z",
-      "result": "Found 72 matching roles; 2 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-12T23:38:23.157Z",
       "result": "Found 72 matching roles; 0 new opening(s)"
@@ -1858,7 +1854,11 @@
     {
       "checkedAt": "2026-12-16T09:49:39.589Z",
       "result": "Found 9 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-16T19:42:20.983Z",
+      "result": "Found 8 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 116
+  "searchCursor": 118
 }
