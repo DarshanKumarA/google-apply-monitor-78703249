@@ -677,37 +677,7 @@
         "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
       ],
-      "verifiedAt": "2026-12-21T07:23:56.069Z",
-      "source": "Google"
-    },
-    {
-      "id": "142947946210435782",
-      "title": "Software Engineer, Security/Privacy",
-      "location": "Hyderabad, Telangana, India",
-      "experience": "Early career",
-      "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/142947946210435782-software-engineer-security-privacy",
-      "firstDetectedAt": "2026-12-11T20:12:50.718Z",
-      "postingDate": "Not published by Google",
-      "expiryDate": "Not listed",
-      "required": [
-        "Bachelor’s degree or equivalent practical experience.",
-        "1 year of experience with software development in one or more programming languages (e.g., Python, C, C++, Java, JavaScript).",
-        "1 year of experience with data structures and algorithms.",
-        "1 year of experience building software for data privacy or security (e.g., identity and access management)."
-      ],
-      "preferred": [
-        "Master's degree or PhD in Computer Science or a related technical field.",
-        "Experience developing accessible technologies.",
-        "Experience in backend coding languages such as GOLang, Rust, or Java.",
-        "Experience in ML model coding languages (e.g., Python)."
-      ],
-      "duties": [
-        "Write product or system development code.",
-        "Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency).",
-        "Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.",
-        "Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality."
-      ],
-      "verifiedAt": "2026-12-21T07:23:56.049Z",
+      "verifiedAt": "2026-12-21T23:31:15.347Z",
       "source": "Google"
     },
     {
@@ -738,7 +708,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-21T07:23:56.087Z",
+      "verifiedAt": "2026-12-21T23:31:15.255Z",
       "source": "Google"
     },
     {
@@ -771,7 +741,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-21T07:23:56.154Z",
+      "verifiedAt": "2026-12-21T23:31:15.236Z",
       "source": "Google"
     },
     {
@@ -1192,7 +1162,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-21T07:23:56.385Z",
+      "verifiedAt": "2026-12-21T23:31:15.542Z",
       "source": "Google"
     },
     {
@@ -1429,10 +1399,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-19T16:48:28.671Z",
-      "result": "Found 72 matching roles; 2 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-19T23:17:18.014Z",
       "result": "Found 73 matching roles; 2 new opening(s)"
@@ -1828,7 +1794,11 @@
     {
       "checkedAt": "2026-12-21T17:03:13.619Z",
       "result": "Found 7 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-21T23:31:14.903Z",
+      "result": "Found 6 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 166
+  "searchCursor": 168
 }
