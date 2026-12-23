@@ -425,7 +425,8 @@
     "79555345612972742": "2026-12-08T00:45:07.414Z",
     "139460656104383174": "2026-12-10T10:33:32.967Z",
     "120323570323595974": "2026-12-11T20:12:50.718Z",
-    "142947946210435782": "2026-12-11T20:12:50.718Z"
+    "142947946210435782": "2026-12-11T20:12:50.718Z",
+    "88935756050899654": "2026-12-23T10:42:08.330Z"
   },
   "baseline": [
     {
@@ -648,6 +649,41 @@
     }
   ],
   "newOpenings": [
+    {
+      "id": "88935756050899654",
+      "title": "Data and AI Engineer",
+      "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
+      "experience": "Early career",
+      "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/88935756050899654-data-and-ai-engineer",
+      "firstDetectedAt": "2026-12-23T10:42:08.330Z",
+      "postingDate": "Not published by Google",
+      "expiryDate": "Not listed",
+      "required": [
+        "Bachelor’s degree in Engineering, Computer Science, a related field, or equivalent practical experience",
+        "Experience in cloud-native architectures, enterprise solutions architecting, consulting, or technical pre-sales solution-selling roles, including experience in software delivery lifecycles.",
+        "Experience with Generative AI (e.g. (LLMs), diffusion models), development workflows and use cases.",
+        "Experience building and architecting ML systems and infrastructure (e.g., for model training, evaluation, deployment, serving).",
+        "Experience with Big Data technologies or concepts (e.g., analytics warehousing, data processing, data transformation, data governance, data migrations, ETL, ELT, SQL, NoSQL, performance or scalability optimizations, batch versus streaming).",
+        "Experience with API design and development for large-scale distributed systems."
+      ],
+      "preferred": [
+        "Experience in working with databases, web technologies, Machine Learning, AI, or cloud foundations (e.g., cloud computing).",
+        "Experience in building or leveraging AI/ML solutions, APIs, or developing applications using AL frameworks or methods.",
+        "Experience in Large Language Models (LLMs) or Natural Language Processing Application Programming Interface, AI products, technologies, or cloud infrastructure.",
+        "Experience in cloud-native architecture (e.g., database administration and solutions, Machine Learning model development and deployment, modernizing legacy applications).",
+        "Experience in data analysis tools (e.g., SQL, MySQL) and techniques (e.g., Machine Learning, statistical analysis, data mining).",
+        "Experience in Google's Machine Learning stack (e.g., TensorFlow, SAX, GeMax, TPUs)."
+      ],
+      "duties": [
+        "Design and deploy scalable data pipelines to ingest and process datasets on cloud platforms.",
+        "Develop machine learning models and integrate them into production systems to solve complex business problems.",
+        "Implement data warehousing solutions to support advanced analytics and business intelligence initiatives.",
+        "Translate business requirements into scalable technical solutions for cloud data migration projects.",
+        "Optimize database performance and query efficiency to minimize latency in cloud-based applications."
+      ],
+      "verifiedAt": "2026-12-23T10:42:09.331Z",
+      "source": "Google"
+    },
     {
       "id": "120323570323595974",
       "title": "Data Center Technician",
@@ -1400,10 +1436,6 @@
   ],
   "checks": [
     {
-      "checkedAt": "2026-11-21T08:55:27.772Z",
-      "result": "Found 70 matching roles; 0 new opening(s)"
-    },
-    {
       "checkedAt": "2026-11-21T16:39:50.071Z",
       "result": "Found 70 matching roles; 0 new opening(s)"
     },
@@ -1798,7 +1830,11 @@
     {
       "checkedAt": "2026-12-23T03:25:31.997Z",
       "result": "Found 6 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-23T10:42:08.330Z",
+      "result": "Found 10 matching roles; 1 new opening(s)"
     }
   ],
-  "searchCursor": 178
+  "searchCursor": 180
 }
