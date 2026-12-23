@@ -426,7 +426,8 @@
     "139460656104383174": "2026-12-10T10:33:32.967Z",
     "120323570323595974": "2026-12-11T20:12:50.718Z",
     "142947946210435782": "2026-12-11T20:12:50.718Z",
-    "88935756050899654": "2026-12-23T10:42:08.330Z"
+    "88935756050899654": "2026-12-23T10:42:08.330Z",
+    "137868421533442758": "2026-12-23T17:36:41.081Z"
   },
   "baseline": [
     {
@@ -650,6 +651,40 @@
   ],
   "newOpenings": [
     {
+      "id": "137868421533442758",
+      "title": "API Management Engineer",
+      "location": "Pune, Maharashtra, India; Bengaluru, Karnataka, India",
+      "experience": "Early career",
+      "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/137868421533442758-api-management-engineer",
+      "firstDetectedAt": "2026-12-23T17:36:41.081Z",
+      "postingDate": "Not published by Google",
+      "expiryDate": "Not listed",
+      "required": [
+        "Bachelor of Engineering degree in Computer Science or a related software engineering field, or equivalent practical experience.",
+        "Experience architecting and implementing APIs, using technologies and standards such as REST, SSE, Websockets, GraphQL, OpenAPI etc.",
+        "Experience with API Gateway/Management with Apigee X/Hybrid/Edge/OPDK.",
+        "Experience with public cloud hosting (e.g., Google Cloud Platform).",
+        "Experience writing code in one or more of the following languages: Java, Python, JavaScript, etc.",
+        "Experience with terminologies and concepts related to AI, including LLMs, Model Inference, and Agents."
+      ],
+      "preferred": [
+        "Experience in customer-facing roles, troubleshooting technical issues and leading API implementations or migrations.",
+        "Good exposure to API Development and full API Lifecycle.Experience in implementing API Security using JWT, OAuth 2.0, etc.",
+        "Experience architecting solutions across private, hybrid, and public clouds (Google Cloud Platform preferred), leveraging load balancing, networking, and security.",
+        "Experience with Infrastructure as Code tools like Terraform and experience with container orchestration and containerization tools, such as Kubernetes and Docker.",
+        "Experience with CI/CD platforms like code hosting platform actions, GitLab CI/CD, etc."
+      ],
+      "duties": [
+        "Work closely with customers during post-sales engagements on their API programs. Produce required design specifications.",
+        "Provide technical leadership, architectural guidance, and help customers go into production with quality technical solutions/implementations with on-premises and multi/hybrid cloud-based Apigee solutions.",
+        "Direct application/microservice development, agent tool-calling integrations, and writing custom policies/extensions.",
+        "Work with customers’ Operations teams to design, deploy, and configure required infrastructure components.",
+        "Work with geographically distributed Apigee Product/Engineering and Customer Engineering teams to drive innovation and excellence in the field of API Management using Apigee."
+      ],
+      "verifiedAt": "2026-12-23T17:36:42.587Z",
+      "source": "Google"
+    },
+    {
       "id": "88935756050899654",
       "title": "Data and AI Engineer",
       "location": "Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
@@ -713,7 +748,7 @@
         "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
       ],
-      "verifiedAt": "2026-12-23T03:25:32.332Z",
+      "verifiedAt": "2026-12-23T17:36:41.459Z",
       "source": "Google"
     },
     {
@@ -744,7 +779,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-23T03:25:32.485Z",
+      "verifiedAt": "2026-12-23T17:36:41.494Z",
       "source": "Google"
     },
     {
@@ -777,7 +812,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-23T03:25:32.357Z",
+      "verifiedAt": "2026-12-23T17:36:41.477Z",
       "source": "Google"
     },
     {
@@ -1198,7 +1233,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-23T03:25:32.880Z",
+      "verifiedAt": "2026-12-23T17:36:41.738Z",
       "source": "Google"
     },
     {
@@ -1435,10 +1470,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-21T16:39:50.071Z",
-      "result": "Found 70 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-21T21:54:11.341Z",
       "result": "Found 70 matching roles; 0 new opening(s)"
@@ -1834,7 +1865,11 @@
     {
       "checkedAt": "2026-12-23T10:42:08.330Z",
       "result": "Found 10 matching roles; 1 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-23T17:36:41.081Z",
+      "result": "Found 12 matching roles; 1 new opening(s)"
     }
   ],
-  "searchCursor": 180
+  "searchCursor": 182
 }
