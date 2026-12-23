@@ -677,7 +677,7 @@
         "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
       ],
-      "verifiedAt": "2026-12-22T11:33:42.652Z",
+      "verifiedAt": "2026-12-23T03:25:32.332Z",
       "source": "Google"
     },
     {
@@ -708,7 +708,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-22T11:33:42.638Z",
+      "verifiedAt": "2026-12-23T03:25:32.485Z",
       "source": "Google"
     },
     {
@@ -741,7 +741,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-22T11:33:42.530Z",
+      "verifiedAt": "2026-12-23T03:25:32.357Z",
       "source": "Google"
     },
     {
@@ -1162,7 +1162,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-22T11:33:42.887Z",
+      "verifiedAt": "2026-12-23T03:25:32.880Z",
       "source": "Google"
     },
     {
@@ -1399,10 +1399,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-21T01:49:50.346Z",
-      "result": "Found 70 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-21T08:55:27.772Z",
       "result": "Found 70 matching roles; 0 new opening(s)"
@@ -1798,7 +1794,11 @@
     {
       "checkedAt": "2026-12-22T23:17:34.557Z",
       "result": "Found 7 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-23T03:25:31.997Z",
+      "result": "Found 6 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 176
+  "searchCursor": 178
 }
