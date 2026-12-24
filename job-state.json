@@ -681,7 +681,7 @@
         "Work with customers’ Operations teams to design, deploy, and configure required infrastructure components.",
         "Work with geographically distributed Apigee Product/Engineering and Customer Engineering teams to drive innovation and excellence in the field of API Management using Apigee."
       ],
-      "verifiedAt": "2026-12-23T17:36:42.587Z",
+      "verifiedAt": "2026-12-24T09:27:17.099Z",
       "source": "Google"
     },
     {
@@ -748,7 +748,7 @@
         "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
       ],
-      "verifiedAt": "2026-12-23T17:36:41.459Z",
+      "verifiedAt": "2026-12-24T09:27:17.173Z",
       "source": "Google"
     },
     {
@@ -779,7 +779,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2026-12-23T17:36:41.494Z",
+      "verifiedAt": "2026-12-24T09:27:17.119Z",
       "source": "Google"
     },
     {
@@ -812,7 +812,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2026-12-23T17:36:41.477Z",
+      "verifiedAt": "2026-12-24T09:27:17.156Z",
       "source": "Google"
     },
     {
@@ -1233,7 +1233,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2026-12-23T17:36:41.738Z",
+      "verifiedAt": "2026-12-24T09:27:17.396Z",
       "source": "Google"
     },
     {
@@ -1470,10 +1470,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-22T09:29:15.580Z",
-      "result": "Found 70 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-22T17:20:26.584Z",
       "result": "Found 70 matching roles; 0 new opening(s)"
@@ -1869,7 +1865,11 @@
     {
       "checkedAt": "2026-12-24T02:41:24.249Z",
       "result": "Found 8 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-24T09:27:16.798Z",
+      "result": "Found 9 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 186
+  "searchCursor": 188
 }
