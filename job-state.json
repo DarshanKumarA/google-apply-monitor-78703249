@@ -716,7 +716,7 @@
         "Translate business requirements into scalable technical solutions for cloud data migration projects.",
         "Optimize database performance and query efficiency to minimize latency in cloud-based applications."
       ],
-      "verifiedAt": "2026-12-24T16:45:45.351Z",
+      "verifiedAt": "2026-12-25T08:28:38.962Z",
       "source": "Google"
     },
     {
@@ -1471,10 +1471,6 @@
   ],
   "checks": [
     {
-      "checkedAt": "2026-11-23T12:34:04.921Z",
-      "result": "Found 70 matching roles; 3 new opening(s)"
-    },
-    {
       "checkedAt": "2026-11-24T00:19:41.568Z",
       "result": "Found 70 matching roles; 1 new opening(s)"
     },
@@ -1869,7 +1865,11 @@
     {
       "checkedAt": "2026-12-25T01:52:17.515Z",
       "result": "Found 9 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2026-12-25T08:28:38.653Z",
+      "result": "Found 9 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 194
+  "searchCursor": 196
 }
