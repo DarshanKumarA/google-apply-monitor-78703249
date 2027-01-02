@@ -681,7 +681,7 @@
         "Work with customers’ Operations teams to design, deploy, and configure required infrastructure components.",
         "Work with geographically distributed Apigee Product/Engineering and Customer Engineering teams to drive innovation and excellence in the field of API Management using Apigee."
       ],
-      "verifiedAt": "2027-01-01T12:32:44.069Z",
+      "verifiedAt": "2027-01-02T01:29:27.447Z",
       "source": "Google"
     },
     {
@@ -716,7 +716,7 @@
         "Translate business requirements into scalable technical solutions for cloud data migration projects.",
         "Optimize database performance and query efficiency to minimize latency in cloud-based applications."
       ],
-      "verifiedAt": "2027-01-01T12:32:44.028Z",
+      "verifiedAt": "2027-01-02T01:29:27.519Z",
       "source": "Google"
     },
     {
@@ -748,7 +748,7 @@
         "Independently execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Collaborate with the partner teams (e.g. Program Managers, Data Center Operations, SW and HW Engineers) to complete tasks, to escalate and resolve defined problems."
       ],
-      "verifiedAt": "2027-01-01T12:32:44.005Z",
+      "verifiedAt": "2027-01-02T01:29:27.498Z",
       "source": "Google"
     },
     {
@@ -779,7 +779,7 @@
         "Execute advanced operational procedures as part of daily work activities and follow security policies and processes.",
         "Work in shift pattern to meet evolving business needs and operational schedules."
       ],
-      "verifiedAt": "2027-01-01T12:32:44.160Z",
+      "verifiedAt": "2027-01-02T01:29:27.485Z",
       "source": "Google"
     },
     {
@@ -812,7 +812,7 @@
         "Establish data cataloging, quality, and governance procedures using Databricks Unity Catalog, Collibra, or Dataplex Knowledge Catalog covering automated metadata harvesting, data lineage, business glossaries, data quality checks, PII tagging, and fine-grained row/column-level security.",
         "Build, test, and integrate practical, data-connected AI agents using Google ADK, Vertex AI, or LangGraph."
       ],
-      "verifiedAt": "2027-01-01T12:32:44.050Z",
+      "verifiedAt": "2027-01-02T01:29:27.466Z",
       "source": "Google"
     },
     {
@@ -1233,7 +1233,7 @@
         "Identify and implement optimizations within the data infrastructure to enhance performance, cost-efficiency, and scalability.",
         "Develop and maintain dashboards and reports to provide actionable insights into data quality, pipeline status, and key operational metrics for the Overhead Imagery Operations and partner teams."
       ],
-      "verifiedAt": "2027-01-01T12:32:44.372Z",
+      "verifiedAt": "2027-01-02T01:29:27.781Z",
       "source": "Google"
     },
     {
@@ -1470,10 +1470,6 @@
     }
   ],
   "checks": [
-    {
-      "checkedAt": "2026-11-30T09:58:00.671Z",
-      "result": "Found 7 matching roles; 0 new opening(s)"
-    },
     {
       "checkedAt": "2026-11-30T23:17:27.119Z",
       "result": "Found 7 matching roles; 0 new opening(s)"
@@ -1869,7 +1865,11 @@
     {
       "checkedAt": "2027-01-01T20:26:42.489Z",
       "result": "Found 7 matching roles; 0 new opening(s)"
+    },
+    {
+      "checkedAt": "2027-01-02T01:29:27.125Z",
+      "result": "Found 7 matching roles; 0 new opening(s)"
     }
   ],
-  "searchCursor": 254
+  "searchCursor": 256
 }
